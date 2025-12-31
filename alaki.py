@@ -1,0 +1,1 @@
+print("Hamintori Alaki")
